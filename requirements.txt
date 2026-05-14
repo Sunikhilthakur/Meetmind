@@ -1,0 +1,13 @@
+openai-whisper
+transformers
+torch
+sumy
+scikit-learn
+pyLDAvis
+rouge-score
+groq
+streamlit
+plotly
+fpdf2
+python-dotenv
+nltk
